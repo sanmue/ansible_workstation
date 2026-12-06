@@ -1,5 +1,7 @@
 # ansible_workstation_flatpak - automated post-installation of my workstation
 
+> :warning: **! unmaintained !**
+
 ## Infos
 
 ### General
